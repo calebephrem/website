@@ -112,7 +112,7 @@
 
     pre code {
       @apply block rounded-sm bg-bg-secondary hover:bg-bg-secondary;
-      @apply text-lg! shadow-none! text-wrap!;
+      @apply text-lg! bg-bg-secondary!;
     }
 
     blockquote {

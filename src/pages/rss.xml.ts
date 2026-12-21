@@ -23,7 +23,6 @@ export async function GET() {
       content: post.rendered?.html,
     })),
 
-    // TODO
-    // stylesheet: "",
+    stylesheet: "/rss.xsl",
   });
 }

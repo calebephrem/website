@@ -1,0 +1,23 @@
+---
+import type { Props } from '../components/site/Head.astro';
+import Page from '../layouts/Page.astro';
+
+
+const { title, banner, description } = Astro.props;
+---
+
+<Page title={title} banner={banner} description={description}>
+	<div class="flex flex-col gap-md">
+		<div class="flex flex-col gap-md">
+			<h1 class="text-6xl">{title}</h1>
+
+			<p class="text-fg-secondary">{description}</p>
+		</div>
+
+		<hr />
+
+		<div class="markdown">
+			<slot />
+		</div>
+	</div>
+</Page>

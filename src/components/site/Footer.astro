@@ -1,0 +1,48 @@
+---
+import { Image } from "astro:assets";
+import { sitedata } from "../../consts";
+import Link from "../ui/Link.astro";
+
+---
+
+<footer class="flex flex-col items-center w-full border-t py-md gap-md">
+	<span class="text-fg-secondary">
+		&copy; {new Date().getFullYear()} {sitedata.author.full}. Licensed under <Link href={sitedata.license}>MIT License</Link>.
+	</span>
+
+	<div class="flex flex-wrap items-center gap-xs">
+		{
+			[
+				{
+					link: "https://github.com/louiszn",
+					title: "Cutie oreo",
+					img: "/88x31/louis.png"
+				},
+				{
+					link: "https://youtu.be/dQw4w9WgXcQ",
+					title: "Made with MY OWN TWO PAWS",
+					img: "/88x31/paws.gif"
+				},
+				{
+					link: "https://en.wikipedia.org/wiki/Web_badge",
+					title: "Web Badges",
+					img: "/88x31.jpg"
+				},
+				{
+					link: "/rss.xml",
+					title: "RSS",
+					img: "/88x31/rss.gif"
+				},
+				{
+					link : "https://voidlinux.org/",
+					title: "Void Linux",
+					img: "/88x31/void.webp"
+				}
+			].map(({ link, title, img }) => (
+				<Link href={link}>
+					<Image src={img} alt={title} title={title} width={88} height={31} class="rounded-none" />
+				</Link>
+			))
+		}
+	</div>
+</footer>

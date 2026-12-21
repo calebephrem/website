@@ -1,0 +1,37 @@
+---
+import Footer from '../components/site/Footer.astro';
+import Head from '../components/site/Head.astro';
+import Header from '../components/site/Header.astro';
+import type { Props as HeadProps } from '../components/site/Head.astro';
+import { describe } from 'astro:schema';
+
+type Props = Partial<HTMLElement> & HeadProps;
+
+const { title, className, description, banner } = Astro.props;
+---
+
+<html lang="en">
+	<head>
+		<Head title={title} description={description} banner={banner} />
+	</head>
+
+	<body>
+
+		<Header />
+
+		<main class={["min-h-[70dvh]", className].join(" ")}>
+			<slot />
+		</main>
+
+		<Footer />
+
+		<script>
+			import Lenis from 'lenis';
+
+			new Lenis({
+				autoRaf: true,
+				lerp: 0.2
+			});
+	</script>
+	</body>
+</html>

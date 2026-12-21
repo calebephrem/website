@@ -1,0 +1,80 @@
+---
+import { Image } from 'astro:assets';
+import FormattedDate from '../components/ui/FormattedDate.astro';
+import Page from './Page.astro';
+import type { CollectionEntry } from 'astro:content';
+
+type Props = CollectionEntry<'blog'>['data'];
+
+const { title, description, publishedAt, updatedAt, banner } = Astro.props;
+---
+
+<Page title={title} description={description} banner={banner.src}>
+	<div>
+		<article class="markdown">
+			<Image width={1020} height={510} src={banner} alt={title} />
+
+			<div class="flex flex-col gap-sm text-center py-sm">
+				<span class="text-fg-secondary">
+					<FormattedDate date={publishedAt} />
+				</span>
+
+				{updatedAt && (
+					<span class="text-sm text-fg-tertiary">
+						Last updated: <FormattedDate date={updatedAt} />
+					</span>
+				)}
+
+				<h1 class="text-4xl md:text-5xl lg:text-6xl leading-16">{title}</h1>
+
+				<p class="text-fg-secondary">{description}</p>
+			</div>
+
+			<hr />
+
+			<div class="flex flex-col gap-md">
+				<slot />
+			</div>
+		</article>
+
+		<!-- Open markdown content links in new tab -->
+		<script>
+			const links = document.querySelectorAll(".markdown .content a") as unknown as HTMLAnchorElement[];
+
+			links.forEach(link => {
+				if (
+					// footnotes
+					!link.classList.contains("data-footnote-backref") &&
+					link.parentElement?.tagName.toLowerCase() !== "sup"  &&
+					// header links (see below)
+					!link.classList.contains("hlink")
+				){
+					link.target = "_blank";
+					link.rel = "noopener";
+				}
+			})
+		</script>
+
+		<!-- Linking to a header using its id -->
+		<script>
+			const h1s = document.querySelectorAll(".markdown .content h1");
+			const h2s = document.querySelectorAll(".markdown .content h2");
+
+			[h1s, h2s].forEach(header => {
+				header.forEach(h => {
+					const a = document.createElement("a");
+
+					a.href = `#${h.id}`;
+					a.textContent = "#";
+					a.className = "plain hlink opacity-30 hover:opacity-100";
+
+					h.textContent = h.textContent + " ";
+
+					h.appendChild(a);
+				})
+			})
+		</script>
+	</div>
+</Page>
+
+

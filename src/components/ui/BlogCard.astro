@@ -1,0 +1,31 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import FormattedDate from './FormattedDate.astro';
+
+type Props = {
+  post:CollectionEntry<'blog'>
+}
+
+const { post } = Astro.props;
+---
+
+<div class="w-full">
+  <a
+    href={`/blog/${post.id}/`}
+    class="flex w-full flex-col justify-between gap-sm bg-bg-secondary hover:bg-bg-tertiary p-md rounded-sm text-fg-primary h-90 no-underline"
+  >
+    <!-- {img && <Image
+      width={720}
+      height={360}
+      src={post.data.banner}
+      alt={post.data.title}
+      class="w-full"
+    />} -->
+
+    <h1 class="text-3xl leading-10">{post.data.title}</h1>
+
+    <p class="text-fg-tertiary h-full">{post.data.description}</p>
+
+    <FormattedDate date={post.data.publishedAt} />
+  </a>
+</div>

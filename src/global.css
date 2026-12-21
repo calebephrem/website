@@ -1,0 +1,192 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f7f7f7;
+  --bg-tertiary: #eaeaea;
+  --fg-primary: #2a2a2a;
+  --fg-secondary: #505050;
+  --fg-tertiary: #707070;
+  --accent: #1070c0;
+  --component: #2563ea;
+  --border: #dddddd;
+
+  --xxs: 0.25rem;
+  --xs: 0.5rem;
+  --sm: 0.75rem;
+  --md: 1.5rem;
+  --lg: 3rem;
+}
+
+@theme {
+  --color-bg-primary: var(--bg-primary);
+  --color-bg-secondary: var(--bg-secondary);
+  --color-bg-tertiary: var(--bg-tertiary);
+  --color-fg-primary: var(--fg-primary);
+  --color-fg-secondary: var(--fg-secondary);
+  --color-fg-tertiary: var(--fg-tertiary);
+  --color-accent: var(--accent);
+  --color-component: var(--component);
+  --color-border: var(--border);
+
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+  --font-code: var(--font-code);
+
+  --spacing-xxs: var(--xxs);
+  --spacing-xs: var(--xs);
+  --spacing-sm: var(--sm);
+  --spacing-md: var(--md);
+  --spacing-lg: var(--lg);
+}
+
+@layer base {
+  * {
+    @apply m-0 p-0 box-border border-border duration-200;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply font-sans bg-bg-primary text-fg-primary wrap-break-word max-w-200 mx-auto p-sm md:p-md text-xl md:text-2xl flex flex-col gap-lg;
+  }
+
+  main,
+  footer {
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      @apply font-display;
+    }
+
+    h1 {
+      @apply text-3xl md:text-4xl leading-16;
+    }
+    h2 {
+      @apply text-2xl md:text-3xl leading-14;
+    }
+    h3 {
+      @apply text-xl md:text-2xl leading-12;
+    }
+
+    p {
+      @apply leading-10;
+    }
+
+    button,
+    a {
+      @apply cursor-pointer w-fit;
+    }
+
+    a,
+    abbr {
+      @apply underline-offset-3;
+    }
+    a:not(:has(button)):not(.plain) {
+      @apply text-accent underline decoration-accent/20 hover:decoration-accent;
+    }
+
+    u {
+      @apply underline-offset-3 decoration-fg-secondary;
+    }
+
+    mark {
+      @apply bg-accent/20 text-fg-primary;
+    }
+
+    img {
+      @apply h-auto rounded-sm;
+    }
+
+    code {
+      @apply font-code bg-bg-secondary hover:bg-bg-tertiary px-xxs rounded-sm text-xl;
+    }
+    kbd {
+      @apply font-code;
+    }
+
+    pre code {
+      @apply block rounded-sm bg-bg-secondary hover:bg-bg-secondary;
+      @apply text-lg! shadow-none! text-wrap!;
+    }
+
+    blockquote {
+      @apply border-l-4 border-accent p-md bg-bg-secondary hover:bg-bg-tertiary;
+
+      code {
+        @apply bg-bg-tertiary;
+      }
+    }
+
+    ol,
+    ul {
+      @apply list-disc ml-md marker:text-accent flex flex-col gap-xxs;
+    }
+    ol {
+      @apply list-decimal;
+    }
+
+    iframe {
+      @apply mx-auto max-w-xl h-auto;
+      aspect-ratio: 16 / 9;
+    }
+
+    table {
+      @apply w-full self-center;
+
+      th {
+        @apply font-display font-normal bg-bg-tertiary;
+      }
+
+      th,
+      td {
+        @apply p-sm border-b;
+      }
+
+      tr {
+        @apply hover:bg-bg-secondary whitespace-nowrap;
+      }
+
+      tr:nth-child(even) {
+        @apply bg-bg-secondary hover:bg-bg-tertiary;
+
+        code {
+          @apply bg-bg-tertiary;
+        }
+      }
+    }
+  }
+  ::-webkit-scrollbar {
+    @apply w-1 h-1;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-bg-secondary;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-accent/80 rounded-sm;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-accent;
+  }
+
+  ::selection {
+    @apply bg-accent/20;
+  }
+  ::-moz-selection {
+    @apply bg-accent;
+  }
+}
+
+@layer utilities {
+  .markdown {
+    @apply flex flex-col gap-md;
+  }
+}

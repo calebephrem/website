@@ -1,0 +1,18 @@
+---
+import Button from "../components/ui/Button.astro";
+import Page from "../layouts/Page.astro";
+
+---
+
+<Page title="Not Found" description="This page doesn't exist" className="flex items-center justify-center">
+  <div class="flex flex-col h-full gap-lg text-center items-center">
+    <h1 class="text-8xl">404</h1>
+
+    <!-- TODO: change the msg to sth else -->
+    <span class="text-fg-secondary">Not found.</span>
+
+    <a href="/">
+      <Button>Back to the homepage</Button>
+    </a>
+  </div>
+</Page>

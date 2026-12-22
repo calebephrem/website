@@ -8,14 +8,14 @@
 /repos https://github.com/calebephrem/repositories 302
 /repositories https://github.com/calebephrem/repositories 302
 
-/repo/_ https://github.com/calebephrem/:splat 302
-/r/_ https://github.com/calebephrem/:splat 302
+/repo/* https://github.com/calebephrem/:splat 302
+/r/* https://github.com/calebephrem/:splat 302
 
 /b /blog 302
-/b/_ /blog/:splat 302
+/b/* /blog/:splat 302
 /posts /blog 302
-/p/_ /blog/:splat 302
-/posts/\* /blog/:splat 302
+/p/* /blog/:splat 302
+/posts/* /blog/:splat 302
 
 /blog/15-amazing-github-repos https://v1.caleb.is-a.dev/blog/amazing-github-repos 302
 /blog/amazing-github-repos https://v1.caleb.is-a.dev/blog/amazing-github-repos 302

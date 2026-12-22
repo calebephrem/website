@@ -1,6 +1,6 @@
 # Website
 
-Welcome to my personal website, built with **Next.js**, **TypeScript**, **Tailwind CSS**, **Lenis**, **Zustand**, and a touch of creativity :3
+Welcome to my personal website, built with **Astro**, **TypeScript**, **Tailwind CSS**, **Lenis**, and a touch of creativity :3
 
 **Live Demo:** [caleb.is-a.dev](https://caleb.is-a.dev)
 
@@ -8,7 +8,7 @@ Welcome to my personal website, built with **Next.js**, **TypeScript**, **Tailwi
 
 ## Features
 
-- Responsive & fast (SSG)
+- Responsive & fast (SSG with Astro)
 - Built with modern tooling
 - Minimal & elegant UI
 - Minimal animations

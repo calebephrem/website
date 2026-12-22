@@ -1,0 +1,29 @@
+---
+import { getCollection } from 'astro:content';
+import BlogCard from '../../components/ui/BlogCard.astro';
+import Page from '../../layouts/Page.astro';
+
+const posts = (await getCollection('blog')).sort(
+	(a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf(),
+);
+---
+
+<Page title="Blog" description="Posts about all kinds of cool stuff I come across.">
+	<div class="flex flex-col gap-md">
+		<div class="flex flex-col gap-md">
+			<h1 class="text-6xl">Blog</h1>
+
+			<p class="text-fg-secondary">Posts about all kinds of cool stuff I come across.</p>
+		</div>
+
+		<hr />
+
+		<div class="grid md:grid-cols-2 gap-xs">
+			{posts.length ?
+				posts.map((post) => (
+					<BlogCard post={post} />
+				)) : <div class="flex items-center justify-center col-span-2 py-md">No posts so far!</div>
+			}
+		</div>
+	</div>
+</Page>

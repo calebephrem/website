@@ -1,0 +1,34 @@
+---
+import Link from "../ui/Link.astro";
+---
+
+<header class="flex items-center justify-between">
+	<nav class="flex items-center border rounded-sm p-xxs">
+		{
+			[
+				{
+					label: "Home",
+					link: "/"
+				},
+				{
+					label: "Blog",
+					link: "/blog"
+				},
+				{
+					label: "Colophon",
+					link: "/colophon"
+				},
+				{
+					label: "AI",
+					link: "/ai"
+				},
+			].map(({ label, link }) => (
+				<a href={link} class="text-fg-tertiary hover:text-fg-primary hover:bg-bg-secondary px-xs sm:px-sm rounded-sm">{label}</a>
+			))
+		}
+	</nav>
+
+	<div class="h-px w-full bg-border hidden md:block" />
+
+	<Link href="/r/website" class="border rounded-full p-xs aspect-square h-full text-sm font-code items-center justify-center text-fg-secondary hover:bg-bg-secondary hover:text-fg-primary hidden md:flex">{"</>"}</Link>
+</header>

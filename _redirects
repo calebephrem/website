@@ -1,26 +1,25 @@
-/discord  https://discord.com/users/1411006542916091975  302
-/dc  https://discord.com/users/1411006542916091975  302
-/ds  https://devhub.vercel.app/join  302
-/chat  https://discord.com/users/1411006542916091975  302
+/discord https://discord.com/users/1411006542916091975 302
+/ds https://devhub.vercel.app/join 302
+/twitter https://x.com/calebephrem 302
+/x https://x.com/calebephrem 302
+/reddit https://reddit.com/u/calebephrem 302
+/github https://github.com/calebephrem 302
 
-/twitter  https://x.com/calebephrem  302
-/x  https://x.com/calebephrem  302
+/repos https://github.com/calebephrem/repositories 302
+/repositories https://github.com/calebephrem/repositories 302
 
-/reddit  https://reddit.com/u/calebephrem  302
-
-/github  https://github.com/calebephrem  302
-/gh  https://github.com/calebephrem  302
-
-/repos  https://github.com/calebephrem/repositories  302
-/repositories  https://github.com/calebephrem/repositories  302
-
-/repo/*  https://github.com/calebephrem/:splat  302
-/r/*  https://github.com/calebephrem/:splat  302
+/repo/_ https://github.com/calebephrem/:splat 302
+/r/_ https://github.com/calebephrem/:splat 302
 
 /b /blog 302
-/b/* /blog/:splat 302
+/b/_ /blog/:splat 302
 /posts /blog 302
-/p/* /blog/:splat 302
-/posts/* /blog/:splat 302
+/p/_ /blog/:splat 302
+/posts/\* /blog/:splat 302
 
-/blog/15-amazing-github-repos /blog/amazing-github-repos 302
+/blog/15-amazing-github-repos https://v1.caleb.is-a.dev/blog/amazing-github-repos 302
+/blog/amazing-github-repos https://v1.caleb.is-a.dev/blog/amazing-github-repos 302
+/blog/88x31-buttons https://v1.caleb.is-a.dev/blog/88x31-buttons 302
+/blog/just-tried-obsidian https://v1.caleb.is-a.dev/blog/just-tried-obsidian 302
+/blog/nodejs-clustering https://v1.caleb.is-a.dev/blog/nodejs-clustering 302
+/blog/rss-feeds https://v1.caleb.is-a.dev/blog/rss-feeds 302

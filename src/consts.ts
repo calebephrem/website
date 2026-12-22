@@ -10,7 +10,7 @@ export const sitedata = {
   },
   url: "https://caleb.is-a.dev",
   license:
-    "hhttps://raw.githubusercontent.com/calebephrem/website/refs/heads/main/LICENSE",
+    "https://raw.githubusercontent.com/calebephrem/website/refs/heads/main/LICENSE",
 };
 
 export const metadata = {

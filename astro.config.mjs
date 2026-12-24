@@ -49,7 +49,7 @@ export default defineConfig({
   fonts: [
     {
       provider: fontProviders.google(),
-      name: "Spectral",
+      name: "PT Serif",
       cssVariable: "--font-sans",
       fallbacks: ["sans-serif"],
       display: "swap",
@@ -57,10 +57,9 @@ export default defineConfig({
 
     {
       provider: fontProviders.google(),
-      name: "Fraunces",
+      name: "Lora",
       cssVariable: "--font-display",
       fallbacks: ["sans-serif"],
-      weights: ["300"],
       display: "swap",
     },
 

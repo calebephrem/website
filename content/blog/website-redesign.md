@@ -1,8 +1,9 @@
 ---
 title: I Redesigned My Website, Here's Why
 description: I recently redesigned my personal website, for several reasons...
-publishedAt: Dec 21, 2026
 banner: ../imgs/site-v1-banner.png
+publishedAt: Dec 21, 2026
+updatedAt: Dec 24, 2026
 ---
 
 Comparing [the older version](https://v1.caleb.is-a.dev) of this website to the current one, we can see major differences in the design, layouts, and technologies used. And in today's post, we're going to see why I remade the website in the first place, what did and didn't change, and the benefits you and I get from the redesign.
@@ -46,7 +47,7 @@ I've also set up Cloudflare redirects for the blogposts, so if you attempt to op
 
 # Why Did I Delete Previous Blogposts?
 
-They're still there, in the old website. The reason why I didn't want to bring them here is because, I used AI for rephrasing, spelling, and grammar checks in many of the blogposts in the previous website, which I'm not going to do here.
+They're still there, in the old website. The reason why I didn't want to bring them here is because I used AI for rephrasing, spelling, and grammar checks in many of the blogposts in the previous website, which I'm not going to do here.
 
 Blogging is just a way of sharing thoughts on the web anyways, and having AI touch it was… not a good idea at all. Though I'm not even good at writing in English (B1+ by the way, still not afraid to write), I think posts fully written by me is better than letting AI enhance it.
 

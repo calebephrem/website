@@ -16,7 +16,7 @@ First and foremost, the handwritten-like fonts gave the previous website the fee
 
 I used [Caveat Brush](https://fonts.google.com/specimen/Caveat+Brush) and [Patrick Hand](https://fonts.google.com/specimen/Patrick+Hand) for the headings and body texts respectively, which, in my opinion, are the _perfect_ fonts for the website. However, they don't seem to provide comfort to the eyes when reading pages with long forms of text (like blogposts for example), as some of you guys have mentioned. And, other fonts don't look as good as the ones above for this specific website.
 
-In addition to that, there are other tools/frameworks that I think better suit this website. Frameworks that are faster, simpler, and provide <abbr title="Quality of Life">QOL</abbr> features out of the box. The frameworks are discussed in the next section.
+In addition to that, there are other tools/frameworks that I thought better suit this website. Frameworks that are faster, simpler, and provide <abbr title="Quality of Life">QOL</abbr> features out of the box. The frameworks are discussed in the next section.
 
 Lastly, some parts of the code in the previous website were written by AI. But this one, It's written from top to bottom [by hand](/ai), which I'm happy about 😸
 
@@ -24,7 +24,7 @@ Lastly, some parts of the code in the previous website were written by AI. But t
 
 First is migration of the JavaScript framework used, from [Next.js](https://nextjs.org/) to [Astro](https://astro.build/). Astro is "The web framework for content-driven websites"[^1], supporting wide range of features out of the box for personal and/or blogging websites. I chose it over Next.js because it provides faster loading times, optimized images, Markdown parsing (supports fontmatter and schema validation with zod) and rendering, <abbr title="Really Simple Syndication">RSS</abbr>, and many other features that just work with very low effort from my end.
 
-[^1]: Astro refers to itself as "The web framework for content-driven websites" on their [landing page](https://astro.build/).
+[^1]: Astro refers to itself as "The web framework for content-driven website" on their [landing page](https://astro.build/).
 
 In addition, there's a major change in the user interface. I've changed it from a notebook-styled, playful and informal to a more professional, or at least, formal one. There's no custom emoji overuse, no skewed or clipped cards or anything. Colors changed, spacing changed, fonts changed, layouts changed, everything changed.
 
@@ -34,7 +34,7 @@ The only unchanged thing that I can think of is the 88x31 button (web badge) row
 
 # Benefits of the Changes
 
-- **Best core web vitals**: Lower LCP and CLS measures.
+- **Best core web vitals**: Lower <abbr title="Largest Contentful Paint">LCP</abbr> and <abbr title="Cumulative Layout Shift">CLS</abbr> measures.
 - **Faster loading times**: Since Astro ships way less JavaScript by default, and optimizes & compresses images (down to 0.1 kilobytes each), the website now loads much faster than before.
 - **Easier for your eyes**: No more handy fonts that are difficult to read.
 - **And most importantly, no AI**: This website is now a place where you don't see anything from [AI](/ai). Just me, and maybe some friends' ideas/suggestions.

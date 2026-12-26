@@ -71,6 +71,4 @@ export default defineConfig({
       display: "swap",
     },
   ],
-
-  compressHTML: true,
 });

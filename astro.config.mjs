@@ -71,4 +71,11 @@ export default defineConfig({
       display: "swap",
     },
   ],
+
+  redirects: {
+    "easter-egg": {
+      destination: "https://c.tenor.com/IB9ol7welioAAAAd/tenor.gif",
+      status: 302,
+    },
+  },
 });

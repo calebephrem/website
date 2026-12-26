@@ -55,12 +55,16 @@ const { title, description, publishedAt, updatedAt, banner } = Astro.props;
 			})
 		</script>
 
-		<!-- Linking to a header using its id -->
+		<!-- Linking to a heading using its id -->
 		<script>
 			const h1s = document.querySelectorAll(".markdown .content h1");
 			const h2s = document.querySelectorAll(".markdown .content h2");
+			const h3s = document.querySelectorAll(".markdown .content h3");
+			const h4s = document.querySelectorAll(".markdown .content h4");
+			const h5s = document.querySelectorAll(".markdown .content h5");
+			const h6s = document.querySelectorAll(".markdown .content h6");
 
-			[h1s, h2s].forEach(header => {
+			[h1s, h2s, h3s, h4s, h5s, h6s].forEach(header => {
 				header.forEach(h => {
 					const a = document.createElement("a");
 

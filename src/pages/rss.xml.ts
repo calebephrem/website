@@ -20,7 +20,10 @@ export async function GET() {
       description: post.data.description,
       pubDate: post.data.publishedAt,
       author: sitedata.author.full,
-      content: post.rendered?.html,
+      content:
+        `<img src="${new URL(post.data.banner.src, sitedata.url)}" alt="${
+          post.data.title
+        }" />` + post.rendered?.html,
     })),
 
     stylesheet: "/rss.xsl",

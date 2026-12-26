@@ -186,7 +186,12 @@
 }
 
 @layer utilities {
-  .markdown {
+  .markdown,
+  .markdown .footnotes {
     @apply flex flex-col gap-md;
+  }
+
+  .markdown .footnotes #footnote-label {
+    @apply text-3xl md:text-4xl leading-16;
   }
 }

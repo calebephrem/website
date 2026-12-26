@@ -3,7 +3,7 @@ title: I Redesigned My Website, Here's Why
 description: I recently redesigned my personal website, for several reasons...
 banner: ../imgs/site-v1-banner.png
 publishedAt: Dec 21, 2026
-updatedAt: Dec 24, 2026
+updatedAt: Dec 25, 2026
 ---
 
 Comparing [the older version](https://v1.caleb.is-a.dev) of this website to the current one, we can see major differences in the design, layouts, and technologies used. And in today's post, we're going to see why I remade the website in the first place, what did and didn't change, and the benefits you and I get from the redesign.
@@ -24,13 +24,13 @@ Lastly, some parts of the code in the previous website were written by AI. But t
 
 First is migration of the JavaScript framework used, from [Next.js](https://nextjs.org/) to [Astro](https://astro.build/). Astro is "The web framework for content-driven websites"[^1], supporting wide range of features out of the box for personal and/or blogging websites. I chose it over Next.js because it provides faster loading times, optimized images, Markdown parsing (supports fontmatter and schema validation with zod) and rendering, <abbr title="Really Simple Syndication">RSS</abbr>, and many other features that just work with very low effort from my end.
 
-[^1]: _Astro_, "Astro", https://astro.build/.
+[^1]: Astro refers to itself as "The web framework for content-driven websites" on their [landing page](https://astro.build/).
 
 In addition, there's a major change in the user interface. I've changed it from a notebook-styled, playful and informal to a more professional, or at least, formal one. There's no custom emoji overuse, no skewed or clipped cards or anything. Colors changed, spacing changed, fonts changed, layouts changed, everything changed.
 
 # What Didn't Change
 
-The only unchanged thing that I could think of is the 88x31 button (web badge) row on the footer. That's it.
+The only unchanged thing that I can think of is the 88x31 button (web badge) row on the footer. That's it.
 
 # Benefits of the Changes
 
@@ -41,11 +41,11 @@ The only unchanged thing that I could think of is the 88x31 button (web badge) r
 
 # Archive
 
-I've archived the old site so that you have access if you need anything, [here](https://v1.caleb.is-a.dev). You can also find the source code hosted under a [`v1` branch](/r/website/tree/v1) in the [same repo](/r/website).
+I've archived the old site so you have access if you need anything, [here](https://v1.caleb.is-a.dev). You can also find the source code hosted under a [`v1` branch](/r/website/tree/v1) in the [same repo](/r/website).
 
 I've also set up Cloudflare redirects for the blogposts, so if you attempt to open a blog post from the previous website in the current one, you're going to land on the post in the old website.
 
-# Why Did I Delete Previous Blogposts?
+# Why Did I Delete the Previous Blogposts?
 
 They're still there, in the old website. The reason why I didn't want to bring them here is because I used AI for rephrasing, spelling, and grammar checks in many of the blogposts in the previous website, which I'm not going to do here.
 

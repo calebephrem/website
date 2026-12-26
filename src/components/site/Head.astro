@@ -22,6 +22,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 <link rel="sitemap" href="/sitemap-index.xml" />
 <link href={sitedata.links.github} rel="me" />
 <link href={sitedata.links.twitter} rel="me" />
+<link rel="webmention" href={`https://webmention.io/${new URL(sitedata.url).hostname}/webmention`} />
 {metadata.alternates.rss && <link
 	rel="alternate"
 	type="application/rss+xml"

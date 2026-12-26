@@ -20,6 +20,8 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <link rel="icon" href="/icon.svg" />
 <link rel="sitemap" href="/sitemap-index.xml" />
+<link href={sitedata.links.github} rel="me" />
+<link href={sitedata.links.twitter} rel="me" />
 {metadata.alternates.rss && <link
 	rel="alternate"
 	type="application/rss+xml"

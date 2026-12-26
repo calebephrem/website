@@ -6,6 +6,10 @@ export const sitedata = {
     first: "Caleb",
     last: "Ephrem",
     full: "Caleb Ephrem",
+  },
+  links: {
+    github: "https://github.com/calebephrem",
+    twitter: "https://twitter.com/calebephrem",
     email: "calebephrem@proton.me",
   },
   url: "https://caleb.is-a.dev",

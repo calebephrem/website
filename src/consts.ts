@@ -13,6 +13,9 @@ export const sitedata = {
     email: "calebephrem@proton.me",
   },
   url: "https://caleb.is-a.dev",
+  get webmention() {
+    return `https://webmention.io/${new URL(this.url).hostname}/webmention`;
+  },
   license:
     "https://raw.githubusercontent.com/calebephrem/website/refs/heads/main/LICENSE",
 };

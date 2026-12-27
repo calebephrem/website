@@ -24,13 +24,15 @@ const { title, className, description, banner } = Astro.props;
 
 		<Footer />
 
-		<script>
-			import Lenis from 'lenis';
 
-			new Lenis({
-				autoRaf: true,
-				lerp: 0.2
-			});
-	</script>
 	</body>
 </html>
+
+<script>
+	import Lenis from 'lenis';
+
+	new Lenis({
+		autoRaf: true,
+		lerp: 0.2
+	});
+</script>

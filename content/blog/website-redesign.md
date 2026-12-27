@@ -43,7 +43,7 @@ The only unchanged thing that I can think of is the 88x31 button (web badge) row
 
 I've archived the old site so you have access if you need anything, [here](https://v1.caleb.is-a.dev). You can also find the source code hosted under a [`v1` branch](/r/website/tree/v1) in the [same repo](/r/website).
 
-I've also set up Cloudflare redirects for the blogposts, so if you attempt to open a blog post from the previous website in the current one, you're going to land on the post in the old website.
+I've also set up Cloudflare redirects for the blogposts, so if you attempt to open a blogpost from the previous website in the current one, you're going to land on the post in the old website.
 
 # Why Did I Delete the Previous Blogposts?
 

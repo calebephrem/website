@@ -1,6 +1,7 @@
 ---
-import bookmarks from "../../content/bookmarks.json" with { type: "json" };
-import ContentPage from "../layouts/ContentPage.astro";
+import bookmarks from "../../../content/bookmarks.json" with { type: "json" };
+import Link from "../../components/ui/Link.astro";
+import ContentPage from "../../layouts/ContentPage.astro";
 ---
 
 <ContentPage
@@ -8,9 +9,9 @@ import ContentPage from "../layouts/ContentPage.astro";
   description="Cool stuff I come across wile surfing the internet."
 >
   <div class="grid md:grid-cols-2 gap-xs">
-    {bookmarks.map(({ title, description, url }) => (
-      <a
-        href={url}
+    {bookmarks.map(({ title, description, url, id }) => (
+      <Link
+        href={`/bookmarks/${id}`}
         class="flex w-full flex-col justify-between gap-sm bg-bg-secondary hover:bg-bg-tertiary p-md rounded-sm text-fg-primary h-60 no-underline"
       >
         <h1 class="text-3xl leading-10">{title}</h1>
@@ -18,7 +19,7 @@ import ContentPage from "../layouts/ContentPage.astro";
         <p class="text-fg-tertiary h-full">{description}</p>
 
         <span class="text-fg-tertiary">{new URL(url).hostname}</span>
-      </a>
+      </Link>
     ))}
   </div>
 </ContentPage>

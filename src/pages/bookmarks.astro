@@ -1,0 +1,24 @@
+---
+import bookmarks from "../../content/bookmarks.json" with { type: "json" };
+import ContentPage from "../layouts/ContentPage.astro";
+---
+
+<ContentPage
+  title="Bookmarks"
+  description="Cool stuff I come across wile surfing the internet."
+>
+  <div class="grid md:grid-cols-2 gap-xs">
+    {bookmarks.map(({ title, description, url }) => (
+      <a
+        href={url}
+        class="flex w-full flex-col justify-between gap-sm bg-bg-secondary hover:bg-bg-tertiary p-md rounded-sm text-fg-primary h-60 no-underline"
+      >
+        <h1 class="text-3xl leading-10">{title}</h1>
+
+        <p class="text-fg-tertiary h-full">{description}</p>
+
+        <span class="text-fg-tertiary">{new URL(url).hostname}</span>
+      </a>
+    ))}
+  </div>
+</ContentPage>

@@ -35,15 +35,15 @@ const rest = posts.filter(({ id }) => post.id !== id);
   <h1>Written a Response?</h1>
 
   <p>
-    If you've written a response or mentioned this blogpost somewhere, let me
-    know by pasting your response link down below!
+    If you've written a response or mentioned this blogpost somewhere on the
+    internet, let me know by dropping the response URL down below!
   </p>
 
   <form class="flex items-center gap-sm flex-col md:flex-row">
     <Input
       class="w-full border"
       type="url"
-      placeholder="Enter response url here"
+      placeholder="Enter your response URL here"
       required
     />
 
@@ -66,7 +66,7 @@ const rest = posts.filter(({ id }) => post.id !== id);
 </BlogPost>
 
 <script>
-import { sitedata } from "../../consts";
+  import { sitedata } from "../../consts";
 
   const form = document.querySelector("form")!;
   const input = document.querySelector("input")!;

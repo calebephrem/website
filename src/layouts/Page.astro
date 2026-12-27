@@ -3,6 +3,7 @@ import Footer from "../components/site/Footer.astro";
 import Head from "../components/site/Head.astro";
 import Header from "../components/site/Header.astro";
 import type { Props as HeadProps } from "../components/site/Head.astro";
+import { sitedata } from "../consts";
 
 type Props = Partial<HTMLElement> & HeadProps;
 
@@ -15,6 +16,20 @@ const { title, className, description, banner } = Astro.props;
   </head>
 
   <body>
+    <div class="h-card" hidden>
+      <a class="p-name u-url" href={sitedata.url}>
+        {sitedata.author.first}
+      </a>
+
+      <img class="u-photo" src="/pfp.jpg" alt={sitedata.author.first} />
+
+      <a class="u-email" href={`mailto:${sitedata.links.email}`}>
+        e
+      </a>
+
+      <div class="p-note">A hobbyist, independant, full-stack developer.</div>
+    </div>
+
     <Header />
 
     <main class={["min-h-[70dvh]", className].join(" ")}>

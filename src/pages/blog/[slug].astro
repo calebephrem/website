@@ -41,7 +41,7 @@ const rest = posts.filter(({ id }) => post.id !== id);
 
   <form class="flex items-center gap-sm flex-col md:flex-row">
     <Input
-      class="w-full"
+      class="w-full border"
       type="url"
       placeholder="Enter response url here"
       required
@@ -66,20 +66,29 @@ const rest = posts.filter(({ id }) => post.id !== id);
 </BlogPost>
 
 <script>
-  import { sitedata } from "../../consts";
+import { sitedata } from "../../consts";
 
   const form = document.querySelector("form")!;
   const input = document.querySelector("input")!;
 
-  form.addEventListener("submit", (e) => {
+  form.addEventListener("submit", async (e) => {
     e.preventDefault();
 
-    fetch(sitedata.webmention, {
-      method: "POST",
-      body: new URLSearchParams({
-        source: new URL(input.value).href,
-        target: window.location.href,
-      }),
-    });
+    try {
+      await fetch(sitedata.webmention, {
+        method: "POST",
+        body: new URLSearchParams({
+          source: new URL(input.value).href,
+          target: window.location.href,
+        }),
+      });
+
+      input.value = "";
+      input.disabled = true;
+      input.placeholder = "Thank you!";
+      input.style.borderColor = "lime";
+    } catch {
+      input.style.borderColor = "red";
+    }
   });
 </script>

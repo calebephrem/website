@@ -191,7 +191,64 @@
     @apply flex flex-col gap-md;
   }
 
-  .markdown .footnotes #footnote-label {
+  .markdown .footnotes #footnote-label,
+  .webmentions .wm-title {
     @apply text-3xl md:text-4xl leading-16;
+  }
+
+  .webmentions {
+    @apply flex flex-col gap-md;
+  }
+
+  .webmentions .wm-faces {
+    @apply list-none m-0 w-fit;
+  }
+
+  .webmentions .wm-avatar {
+    @apply w-lg h-lg rounded-full object-cover bg-bg-tertiary;
+  }
+
+  .webmentions .wm-avatar-empty {
+    @apply bg-bg-tertiary;
+  }
+
+  .webmentions .wm-replies {
+    @apply list-none m-0 flex flex-col gap-sm;
+  }
+
+  .webmentions .wm-reply {
+    @apply grid gap-sm border-t py-sm;
+  }
+
+  .webmentions .wm-reply-head {
+    @apply flex items-center flex-wrap gap-xs;
+  }
+
+  .webmentions .wm-author {
+    @apply flex items-center gap-xs;
+  }
+
+  .webmentions .wm-verb {
+    @apply text-fg-tertiary;
+  }
+
+  .webmentions .wm-permalink {
+    @apply ml-auto text-fg-tertiary decoration-accent/0;
+
+    &::after {
+      content: " ⮺";
+    }
+  }
+
+  .webmentions .wm-permalink:hover {
+    @apply text-accent underline decoration-accent;
+  }
+
+  .webmentions .wm-content {
+    @apply text-fg-secondary;
+  }
+
+  .webmentions .wm-content img {
+    @apply max-w-full h-auto;
   }
 }

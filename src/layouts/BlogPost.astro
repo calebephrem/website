@@ -1,82 +1,84 @@
 ---
-import { Image } from 'astro:assets';
-import FormattedDate from '../components/ui/FormattedDate.astro';
-import Page from './Page.astro';
-import type { CollectionEntry } from 'astro:content';
+import { Image } from "astro:assets";
+import FormattedDate from "../components/ui/FormattedDate.astro";
+import Page from "./Page.astro";
+import type { CollectionEntry } from "astro:content";
 
-type Props = CollectionEntry<'blog'>['data'];
+type Props = CollectionEntry<"blog">["data"];
 
 const { title, description, publishedAt, updatedAt, banner } = Astro.props;
 ---
 
 <Page title={title} description={description} banner={banner.src}>
-	<div>
-		<article class="markdown">
-			<Image width={1020} height={510} src={banner} alt={title} />
+  <div>
+    <article class="markdown">
+      <Image width={1020} height={510} src={banner} alt={title} />
 
-			<div class="flex flex-col gap-sm text-center py-sm">
-				<span class="text-fg-secondary">
-					<FormattedDate date={publishedAt} />
-				</span>
+      <div class="flex flex-col gap-sm text-center py-sm">
+        <span class="text-fg-secondary">
+          <FormattedDate date={publishedAt} />
+        </span>
 
-				{updatedAt && (
-					<span class="text-sm text-fg-tertiary">
-						Last updated: <FormattedDate date={updatedAt} />
-					</span>
-				)}
+        {updatedAt && (
+          <span class="text-sm text-fg-tertiary">
+            Last updated: <FormattedDate date={updatedAt} />
+          </span>
+        )}
 
-				<h1 class="text-4xl md:text-5xl lg:text-6xl">{title}</h1>
+        <h1 class="text-4xl md:text-5xl lg:text-6xl">{title}</h1>
 
-				<p class="text-fg-secondary">{description}</p>
-			</div>
+        <p class="text-fg-secondary">{description}</p>
+      </div>
 
-			<hr />
+      <hr />
 
-			<div class="flex flex-col gap-md">
-				<slot />
-			</div>
-		</article>
-	</div>
+      <div class="flex flex-col gap-md">
+        <slot />
+      </div>
+    </article>
+  </div>
 </Page>
 
 <!-- Open markdown content links in new tab -->
 <script>
-	const links = document.querySelectorAll(".markdown .content a") as unknown as HTMLAnchorElement[];
+  const links = document.querySelectorAll(
+    ".markdown .content a",
+  ) as unknown as HTMLAnchorElement[];
 
-	links.forEach(link => {
-		if (
-			// footnotes
-			!link.classList.contains("data-footnote-backref") &&
-			link.parentElement?.tagName.toLowerCase() !== "sup"  &&
-			// header links (see below)
-			!link.classList.contains("hlink")
-		){
-			link.target = "_blank";
-			link.rel = "noopener";
-		}
-	})
+  links.forEach((link) => {
+    if (
+      // footnotes
+      !link.classList.contains("data-footnote-backref") &&
+      link.parentElement?.tagName.toLowerCase() !== "sup" &&
+      // header links (see below)
+      !link.classList.contains("hlink")
+    ) {
+      link.target = "_blank";
+      link.rel = "noopener";
+    }
+  });
 </script>
 
 <!-- Linking to a heading using its id -->
 <script>
-	const h1s = document.querySelectorAll(".markdown .content h1");
-	const h2s = document.querySelectorAll(".markdown .content h2");
-	const h3s = document.querySelectorAll(".markdown .content h3");
-	const h4s = document.querySelectorAll(".markdown .content h4");
-	const h5s = document.querySelectorAll(".markdown .content h5");
-	const h6s = document.querySelectorAll(".markdown .content h6");
+  const h1s = document.querySelectorAll(".markdown .content h1");
+  const h2s = document.querySelectorAll(".markdown .content h2");
+  const h3s = document.querySelectorAll(".markdown .content h3");
+  const h4s = document.querySelectorAll(".markdown .content h4");
+  const h5s = document.querySelectorAll(".markdown .content h5");
+  const h6s = document.querySelectorAll(".markdown .content h6");
 
-	[h1s, h2s, h3s, h4s, h5s, h6s].forEach(header => {
-		header.forEach(h => {
-			const a = document.createElement("a");
+  [h1s, h2s, h3s, h4s, h5s, h6s].forEach((header) => {
+    header.forEach((h) => {
+      const a = document.createElement("a");
 
-			a.href = `#${h.id}`;
-			a.textContent = "#";
-			a.className = "plain hlink opacity-30 hover:opacity-100";
+      a.href = `#${h.id}`;
+      a.textContent = "#";
+      a.className = "plain hlink opacity-30 hover:opacity-100";
 
-			h.textContent = h.textContent + " ";
+      h.textContent = h.textContent + " ";
 
-			h.appendChild(a);
-		})
-	})
+      h.appendChild(a);
+    });
+  });
 </script>

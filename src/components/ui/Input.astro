@@ -1,9 +1,12 @@
 ---
-import type { HTMLAttributes } from 'astro/types';
+import type { HTMLAttributes } from "astro/types";
 
-type Props = HTMLAttributes<'input'>
+type Props = HTMLAttributes<"input">;
 
-const {class: className, ...props} = Astro.props;
+const { class: className, ...props } = Astro.props;
 ---
 
-<input class={["bg-bg-secondary rounded-sm py-xs px-md w-fit", className].join(" ")} {...props} />
+<input
+  class={["bg-bg-secondary rounded-sm py-xs px-md w-fit", className].join(" ")}
+  {...props}
+/>

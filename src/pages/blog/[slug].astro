@@ -50,6 +50,8 @@ const rest = posts.filter(({ id }) => post.id !== id);
     <Button class="w-full md:w-fit">Send Webmention</Button>
   </form>
 
+  <div data-webmention-target={Astro.site!.href} />
+
   {rest.length ? (
     <>
       <h1>Read more</h1>
@@ -92,3 +94,5 @@ const rest = posts.filter(({ id }) => post.id !== id);
     }
   });
 </script>
+
+<script src="https://webmention.io/js/webmention-render.js" defer></script>

@@ -10,7 +10,7 @@ import Link from "../ui/Link.astro";
     <Link href={sitedata.license}>MIT License</Link>.
   </span>
 
-  <div class="flex flex-wrap items-center gap-xs">
+  <div class="flex flex-wrap items-center justify-center gap-xs">
     {[
       {
         link: "https://github.com/louiszn",
@@ -24,7 +24,7 @@ import Link from "../ui/Link.astro";
       },
       {
         link: "https://en.wikipedia.org/wiki/Web_badge",
-        title: "Web Badges",
+        title: "Web badges",
         img: "/88x31.jpg",
       },
       {
@@ -36,6 +36,25 @@ import Link from "../ui/Link.astro";
         link: "https://voidlinux.org/",
         title: "Void Linux",
         img: "/88x31/void.webp",
+      },
+      {
+        link: "https://astro.build/",
+        title: "Powered by Astro",
+        img: "/88x31/astro.png",
+      },
+      {
+        link: "https://www.w3.org/TR/webmention/",
+        title: "Webmention",
+        img: "/88x31/webmention.png",
+      },
+      {
+        link: "https://indieweb.org/",
+        title: "Indieweb",
+        img: "/88x31/indieweb.png",
+      },
+      {
+        title: "Made by a human",
+        img: "/88x31/human.svg",
       },
     ].map(({ link, title, img }) => (
       <Link href={link}>

@@ -2,6 +2,8 @@
 import { type CollectionEntry, getCollection, render } from 'astro:content';
 import BlogCard from '../../components/ui/BlogCard.astro';
 import BlogPost from '../../layouts/BlogPost.astro';
+import Input from '../../components/ui/Input.astro';
+import Button from '../../components/ui/Button.astro';
 
 const posts = (await getCollection('blog')).sort(
 	(a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf(),
@@ -30,6 +32,16 @@ const rest = posts.filter(({ id }) => post.id !== id)
 		<Content />
 	</div>
 
+	<h1>Written a Response?</h1>
+
+	<p>If you've written a response or mentioned this blogpost somewhere, let me know by pasting your response link down below!</p>
+
+	<form class="flex items-center gap-sm flex-col md:flex-row">
+		<Input class="w-full" type="url" placeholder="Enter response url here" required />
+
+		<Button class="w-full md:w-fit">Send Webmention</Button>
+	</form>
+
 	{rest.length ?
 		<h1>Read more</h1>
 
@@ -42,3 +54,23 @@ const rest = posts.filter(({ id }) => post.id !== id)
 		<></>
 	}
 </BlogPost>
+
+<script>
+	import { sitedata } from "../../consts";
+
+	const form = document.querySelector("form")!;
+	const input = document.querySelector("input")!;
+
+	form.addEventListener("submit", (e) => {
+		e.preventDefault();
+
+
+		fetch(sitedata.webmention, {
+			method: "POST",
+			body: new URLSearchParams({
+				source: new URL(input.value).href,
+				target: window.location.href,
+			})
+		})
+	})
+</script>

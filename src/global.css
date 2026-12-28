@@ -50,7 +50,7 @@
   }
 
   body {
-    @apply font-sans bg-bg-primary text-fg-primary wrap-break-word max-w-200 mx-auto p-sm md:p-md text-xl md:text-2xl flex flex-col gap-lg border-x;
+    @apply font-sans bg-bg-primary text-fg-primary wrap-break-word max-w-200 mx-auto p-sm md:p-md text-xl md:text-2xl flex flex-col gap-lg;
   }
 
   main,
@@ -99,7 +99,7 @@
     }
 
     img {
-      @apply h-auto rounded-sm border;
+      @apply h-auto rounded-sm;
     }
 
     code {

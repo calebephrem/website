@@ -12,7 +12,7 @@ import ContentPage from "../layouts/ContentPage.astro";
     {bookmarks.map(({ title, description, url }) => (
       <Link
         href={url}
-        class="flex w-full flex-col justify-between gap-sm bg-bg-secondary hover:bg-bg-tertiary p-md rounded-sm text-fg-primary h-60 no-underline"
+        class="flex w-full flex-col justify-between gap-sm bg-bg-secondary hover:bg-bg-tertiary p-md rounded-sm text-fg-primary h-60 no-underline border"
       >
         <h1 class="text-3xl leading-10">{title}</h1>
 

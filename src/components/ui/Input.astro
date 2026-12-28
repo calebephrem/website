@@ -7,6 +7,9 @@ const { class: className, ...props } = Astro.props;
 ---
 
 <input
-  class={["bg-bg-secondary rounded-sm py-xs px-md w-fit", className].join(" ")}
+  class={[
+    "bg-bg-secondary rounded-sm py-xs px-md w-fit border",
+    className,
+  ].join(" ")}
   {...props}
 />
